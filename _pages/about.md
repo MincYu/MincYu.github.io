@@ -38,17 +38,14 @@ I am looking for self-motivated graduate students and research assistants (RAs) 
 
 ### Current Membership of Program Committee
 
-- IEEE ICDCS 2026
-- IEEE/ACM CCGrid 2026
-- IEEE HiPC 2026
-- IEEE ISPA 2026 (Program Vice-Chair)
-- ChinaSys 2026
-- FAISys 2026
+- USENIX OSDI 2027
+- IEEE ICDCS 2027
 
 
 ### News
 
 <ul class="news-list">
+  <li><span class="news-entry"><span class="news-date">2026/12:</span> <span class="news-text">AM-Bench accepted to ICLR'27.</span></span></li>
   <li><span class="news-entry"><span class="news-date">2026/11:</span> <span class="news-text">Our paper "Model-as-a-Service in the Wild" received the <strong>Best Paper Award</strong> at ATC'26. Congratulations to Yiyun and all co-authors!</span></span></li>
   <li><span class="news-entry"><span class="news-date">2026/11:</span> <span class="news-text">PixelFlow accepted to HPCA'27.</span></span></li>
   <li><span class="news-entry"><span class="news-date">2026/09:</span> <span class="news-text">One paper accepted to ATC'26.</span></span></li>
