@@ -45,6 +45,8 @@ I am looking for self-motivated graduate students and research assistants (RAs) 
 ### News
 
 <ul class="news-list">
+  <li><span class="news-entry"><span class="news-date">2026/12:</span> <span class="news-text">Give a Grand Challenges talk at FAISys'26, “<a href="https://www.faisys.net/2026/keynotes-grand-challenges.html#grand-challenge-1">From Task Efficiency to Improvement Efficiency: Feedback-Centric Design for Agent Systems</a>”.</span></span></li>
+  <li><span class="news-entry"><span class="news-date">2026/12:</span> <span class="news-text">We released <a href="https://github.com/truagent-world">TruAgent</a>, an open-source platform that provides realistic environments and verifiable feedback for agent systems.</span></span></li>
   <li><span class="news-entry"><span class="news-date">2026/12:</span> <span class="news-text">AM-Bench accepted to ICLR'27.</span></span></li>
   <li><span class="news-entry"><span class="news-date">2026/11:</span> <span class="news-text">Our paper "Model-as-a-Service in the Wild" received the <strong>Best Paper Award</strong> at ATC'26. Congratulations to Yiyun and all co-authors!</span></span></li>
   <li><span class="news-entry"><span class="news-date">2026/11:</span> <span class="news-text">PixelFlow accepted to HPCA'27.</span></span></li>
